@@ -1,0 +1,6 @@
+{
+  "name": "EduNexus AI",
+  "description": "AI-powered smart campus assistant connecting academic learning, aptitude prep, mock interviews, career tools, and campus analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
